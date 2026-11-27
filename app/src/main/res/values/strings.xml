@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalar.Film</string>
+    <string name="developer_credit">Developed by DeadCoder</string>
+    <string name="search_hint">گەڕان بۆ فیلم یان زنجیرە...</string>
+    <string name="cat_all">هەموو</string>
+    <string name="cat_movies">فیلمەکان</string>
+    <string name="cat_series">زنجیرەکان</string>
+    <string name="cat_action">ئاکشن</string>
+    <string name="cat_drama">دراما</string>
+    <string name="watch_now">ئێستا سەیری بکە</string>
+    <string name="story_title">چیرۆکی فیلم</string>
+</resources>
